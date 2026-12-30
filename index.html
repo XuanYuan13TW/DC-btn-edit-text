@@ -689,45 +689,6 @@
             text-align: center;
         }
 
-        .video-container {
-            margin-top: 20px;
-            position: relative;
-            width: 100%;
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 0 20px rgba(88, 101, 242, 0.4);
-            background: linear-gradient(45deg, #5865f2, #00b0f4);
-            padding: 3px;
-        }
-
-        .video-container::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: linear-gradient(45deg, #5865f2, #00b0f4, #5865f2);
-            background-size: 200% 200%;
-            animation: gradient 5s ease infinite;
-            z-index: -1;
-            border-radius: 15px;
-        }
-
-        .video-inner {
-            position: relative;
-            width: 100%;
-            background: #36393f;
-            border-radius: 12px;
-            overflow: hidden;
-        }
-
-        .video-inner video {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
-
         @keyframes gradient {
             0% {
                 background-position: 0% 50%;
@@ -798,15 +759,6 @@
                 <button class="action-button" onclick="undoLastAction(event)">返回上一步</button>
                 <button class="action-button" onclick="redoLastAction(event)">返回下一步</button>
                 <button class="action-button" onclick="copyText(event)">複製文字</button>
-            </div>
-
-            <div class="video-container">
-                <div class="video-inner">
-                    <video controls>
-                        <source src="示範影片.mp4" type="video/mp4">
-                        您的瀏覽器不支援影片播放。
-                    </video>
-                </div>
             </div>
         </div>
 
